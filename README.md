@@ -1,0 +1,2 @@
+# Qudratillo-bot
+Qudratillo akamga
